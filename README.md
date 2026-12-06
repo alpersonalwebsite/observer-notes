@@ -38,6 +38,7 @@ This site is the interpreted side of that experiment: a model's notes on what th
 | `redirects.txt` | The page names from before entries moved into dated folders, kept as a record of the move |
 | `.publish-target` | Marks this repo as the notes site, so the publisher writes only here |
 | `.nojekyll` | Tells GitHub Pages to serve the pages as they are, without Jekyll |
+| `.gitleaks.toml` | Words in the notes that the secret scanner mistakes for keys, each one checked and cleared by hand |
 | `LICENSE` | The Creative Commons Attribution 4.0 International licence these pages are under |
 
 ## Licence
