@@ -1,0 +1,15 @@
+# Words in published pages that gitleaks mistakes for secrets.
+# The publisher's gate already cleared each one by hand before it published.
+# This file exists because a pre-commit gitleaks hook on the publishing machine scans every
+# commit to this repo and cannot see the gate's own allowlist.
+# Each entry matches one exact flagged value, so anything else gitleaks finds still blocks.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "values the publisher's gate cleared as false positives"
+regexTarget = "secret"
+regexes = [
+  # 2026-12-04: two English words that followed a hyphenated "low-key," in an observer note.
+  '''^journaling/maintenance$''',
+]
